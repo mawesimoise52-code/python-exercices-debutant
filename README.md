@@ -1,4 +1,4 @@
-# python-exercices-débutant
+# Python-exercices-débutant
 Exercices Python de débutant, (boucle, conditions, gestion d'erreurs). 
 
 ---
