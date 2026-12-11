@@ -7,9 +7,9 @@ Exercices Python de débutant, (boucle, conditions, gestion d'erreurs).
 - Python 3.x installé sur votre machine.
 
 ### 🏀 Utilisation
-Clonez le dépôt ou téléchargez les fichiers, puis lancez un exercise avec :
-\ `\ `\ `bash
-python nom_du_fichier.py
-\ `\ `\ `
+Clonez le dépôt ou téléchargez les fichiers, puis lancez un exercice avec la commande suivante :
+  
+  python nom_du_fichier.py
 
 ---
+✍️ Réalisé par **Sunrise Alliance Moses DEV_OO1** 🎆
