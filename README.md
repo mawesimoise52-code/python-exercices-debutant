@@ -1,15 +1,15 @@
-# python-exercices-d-butant
+# python-exercices-débutant
 Exercices Python de débutant, (boucle, conditions, gestion d'erreurs). 
 
 ---
 
-## 🛠️ Prérequis
+### 🛠️ Prérequis
 - Python 3.x installé sur votre machine.
 
-## 🏀 Utilisation
+### 🏀 Utilisation
 Clonez le dépôt ou téléchargez les fichiers, puis lancez un exercise avec :
-\'\'\'bash
+\ `\ `\ `bash
 python nom_du_fichier.py
-\'\'\'
+\ `\ `\ `
 
 ---
